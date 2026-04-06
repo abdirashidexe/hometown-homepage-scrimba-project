@@ -1,0 +1,17 @@
+{
+  "name": "hometown-homepage-somalia",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "homepage": "https://abdirashidexe.github.io/hometown-homepage-scrimba-project",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "gh-pages -d ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
